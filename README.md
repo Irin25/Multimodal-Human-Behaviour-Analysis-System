@@ -168,7 +168,6 @@ python appmain.py
 - Blink detection is an approximation
 - Session data is temporary unless exported
 - Built for education and research. It is not a medical or clinical diagnostic tool, and its scores should not be used to diagnose anything.
+  
 
-## License
-
-This project is for educational and research purposes. See the [LICENSE](LICENSE) file for details.
+This project is for educational and research purposes.
