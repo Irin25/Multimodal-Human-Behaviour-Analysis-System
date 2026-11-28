@@ -41,6 +41,58 @@ behavioural monitoring.
 Two-phase personalised calibration: 1. Silence phase --- captures
 environment and neutral pose 2. Speech phase --- captures vocal baseline
 
+## 📸 Screenshots
+
+> Faces are blurred for privacy.
+
+### Live Analysis Dashboard
+Real-time facial emotion, audio emotion, eye gaze, head pose, blink rate, attention, stress and distraction, with a live behavioural event log.
+
+<p align="center">
+  <img src="screenshots/04-live-dashboard.jpg" alt="MHBAS live dashboard" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td><img src="screenshots/05-live-dashboard-neutral.jpg" alt="Live dashboard, neutral state" /></td>
+    <td><img src="screenshots/06-live-dashboard-alerts.jpg" alt="Live dashboard with alerts" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Neutral state</sub></td>
+    <td align="center"><sub>Behavioural alerts</sub></td>
+  </tr>
+</table>
+
+### Guided Calibration
+Before each session the system calibrates in two phases: staying still and silent, then speaking naturally.
+
+<table>
+  <tr>
+    <td><img src="screenshots/01-system-ready.jpg" alt="System ready" /></td>
+    <td><img src="screenshots/02-calibration-stay-still.jpg" alt="Calibration: stay still" /></td>
+    <td><img src="screenshots/03-calibration-speak-naturally.jpg" alt="Calibration: speak naturally" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>System ready</sub></td>
+    <td align="center"><sub>Phase 1: stay still</sub></td>
+    <td align="center"><sub>Phase 2: speak naturally</sub></td>
+  </tr>
+</table>
+
+### Session Metrics and Overview
+Post-session analytics: stress timeline, stress distribution, average attention, blink rate, alerts and a final assessment.
+
+<table>
+  <tr>
+    <td><img src="screenshots/08-session-metrics.jpg" alt="Session metrics" /></td>
+    <td><img src="screenshots/09-session-overview.jpg" alt="Session overview" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Session metrics</sub></td>
+    <td align="center"><sub>Session overview</sub></td>
+  </tr>
+</table>
+
 ## Technologies Used
 
 ### Computer Vision
